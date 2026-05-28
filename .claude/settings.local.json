@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"H:\\\\Program Files \\(x86\\)\\\\vs2022\\\\Common7\\\\IDE\\\\devenv.com\" \"e:\\\\MyServer\\\\Server\\\\Server.sln\" /Build Release /Project CustomBroadcastServer /out \"e:\\\\MyServer\\\\Bat\\\\buildlog\\\\CustomBroadcastServer_vs2022.log\")",
+      "Bash(cmd /c \"if not exist \"\"e:\\\\MyServer\\\\Bat\\\\buildlog\"\" mkdir \"\"e:\\\\MyServer\\\\Bat\\\\buildlog\"\"\")",
+      "Bash(cmd /c \"dir e:\\\\MyServer\\\\Lib\\\\Release\\\\LuaServer* 2>&1\")",
+      "Bash(dir:*)",
+      "Bash(find:*)",
+      "Bash(powershell -NoProfile -Command:*)",
+      "Bash(python *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git add *)",
+      "Skill(build-with-vs2022)"
+    ]
+  }
+}
