@@ -1,0 +1,204 @@
+
+国服版本
+https://172.16.126.125/svn/LW20170101/trunk
+
+https://172.16.119.12/svn/Bin/trunk
+
+繁中版本
+https://172.16.126.125/svn/LW20170101/branches/fanti191015
+https://172.16.119.12/svn/Bin/branches/fanti191015
+
+
+越南版本
+https://172.16.0.221/svn/LW20170101/branches/yuenan200105
+https://172.16.119.12/svn/Bin/branches/yuenan200105
+
+
+韩国韩版
+https://172.16.0.221/svn/LW20170101/branches/Hanguo0518
+https://172.16.119.12/svn/Bin/branches/Hanguo0518
+
+泰国版本
+https://172.16.0.221/svn/LW20170101/branches/taiguo0723
+https://172.16.119.12/svn/Bin/branches/taiguo0723
+
+https://172.16.126.125/svn/LW20170101/branches/english210520
+https://172.16.119.12/svn/Bin/branches/english210520
+
+https://172.16.126.125/svn/LW20170101/branches/japan210520
+https://172.16.119.12/svn/Bin/branches/japan210520
+
+小游戏分支：
+https://172.16.119.12/svn/Bin/branches/mini211123  
+
+---------------------------------------------------------------------
+如果后面有临时切分支，分支名为xxxxxxxx(例如：beifen0623)
+则svn路径为：
+https://172.16.126.125/svn/LW20170101/branches/xxxxxxxx
+https://172.16.119.12/svn/Bin/branches/xxxxxxxx
+
+
+
+千均分支：
+	https://172.16.119.12/svn/Bin/branches/qianjun0817
+	https://172.16.126.125/svn/LW20170101/branches/qianjun0817
+	
+	https://172.16.126.125/svn/LW20170101/branches/qianjun0817/Cluster/LoginServer/Src/ClientState_Login.cpp
+
+
+英文主干开提交了，春节假期海外版本问题分支处理@所有人 
+英文1.27迭代分支：https://172.16.119.12/svn/Bin/branches/bfenglish220120
+韩国：https://172.16.119.12/svn/Bin/branches/bfhanguo221020
+繁中：https://172.16.119.12/svn/Bin/branches/bffanti2210201
+越南：https://172.16.119.12/svn/Bin/branches/bfyuenan221020
+日文：https://172.16.119.12/svn/Bin/branches/bfjapan221020
+泰国：https://172.16.119.12/svn/Bin/branches/bftaiguo221020
+
+
+
+svn://172.16.129.183/lw_h5/client
+svn://172.16.129.183/lw_h5/server
+svn://172.16.129.183/lw_h5/admin_www
+svn://172.16.129.183/lw_h5/cehua
+svn://172.16.129.183/lw_h5/document_shared
+svn://172.16.129.183/lw_h5/client/bin
+svn://172.16.129.183/lw_h5/server/publish
+
+
+
+svn://172.16.129.183/lw_h5/branches/beifen230717/server/publish
+svn://172.16.129.183/lw_h5/branches/beifen230717/client/bin
+svn://172.16.129.183/lw_h5/branches/beifen230717/cehua
+
+https://172.16.119.12/svn/Bin/trunk/Cluster/DBProcedure.dbs
+https://172.16.119.12/svn/Bin/trunk/Server/Data/Scp/DBProcedure.dbs
+https://172.16.119.12/svn/Bin/trunk/Social/Data/cp/DBProcedure.dbs
+
+
+美术路径：https://172.16.0.43/svn/Art
+
+
+h5项目账号密码：
+wucong
+3489hgisu
+
+
+121.37.246.228
+ldFxfu9W0rycyPn!Kos
+环境搭好了
+
+SVN：
+wucong wcpDT1020
+wucong 2qMLIXpx2c
+
+
+LW:
+wucong WCwax1203
+
+域账号：WCwax1203
+
+
+
+-- 福利版
+https://172.16.119.12/svn/Bin/branches/beifen260115
+https://172.16.119.12/svn/Bin/branches/FLB260115
+
+-- 团结分支
+https://172.16.126.125/svn/LW20170101/branches/TJ260714
+https://172.16.119.12/svn/Bin/branches/TJ260714
+
+--2022unity分支
+https://172.16.119.12/svn/Bin/branches/22Unity260730
+https://172.16.126.125/svn/LW20170101/branches/22Unity260730
+
+https://172.16.126.125/svn/LW20170101/branches/beifen260910
+https://172.16.119.12/svn/Bin/branches/beifen260910
+
+172.19.3.16
+
+
+C:\Users\wucong\.local\bin\claude.exe
+
+
+吴聪的密钥：
+OpenAI 兼容 https://chat-test.q1.com/v1
+Claude / Gemini SDK https://chat-test.q1.com
+自定义url:https://chat-test.q1.com
+key：sk-b05687b8770d5beeeebc771aa8308bc6b224c9d9
+
+https://chat.q1.com/v2 外网平台
+https://chat.q1.com/v1
+密钥：sk-b442ab32601c263311f4c15605c2377de94bc9ce
+https://chat-test.q1.com
+
+{
+"name": "ANTHROPIC_BASE_URL",
+"value": "https://chat-test.q1.com/v1"
+},
+{
+	"name": "ANTHROPIC_AUTH_TOKEN",
+	"value": "sk-b05687b8770d5beeeebc771aa8308bc6b224c9d9"
+},
+{
+	"name": "ANTHROPIC_MODEL",
+	"value": "qwen3.6-plus"
+},
+
+
+"claudeCode.fallbackModel": null,
+"claudeCode.allowModelSwitching": false,
+"claudeCode.model": "qwen3.6-plus",
+
+"claudeCode.model": "claude-opus-4-7",
+
+"claudeCode.model": "deepseek-v4-pro",
+
+"model": "opus[1m]",
+
+
+工作区配置：
+{
+	"name": "ANTHROPIC_BASE_URL",
+	"value": "https://chat-test.q1.com/v1"
+},
+{
+	"name": "ANTHROPIC_AUTH_TOKEN",
+	"value": "sk-b05687b8770d5beeeebc771aa8308bc6b224c9d9"
+},
+{
+	"name": "ANTHROPIC_MODEL",
+	"value": "deepseek-v4-pro"
+},
+"claudeCode.model": "deepseek-v4-pro",
+ -- 无法命中缓存配置
+"CLAUDE_CODE_ATTRIBUTION_HEADER": "0"
+"CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "40",
+
+bugk6@szgla.cn
+mail.szgla.cn 993
+mail.szgla.cn 465
+
+方案一：切换到 Bypass permissions（最彻底，推荐）
+在 VS Code 设置里操作：
+按 Ctrl + ,（Mac: Cmd + ,）打开设置
+搜索 claude code
+找到 Allow Dangerously Skip Permissions，勾选启用
+找到 Initial Permission Mode，改为 bypassPermissions
+重启 VS Code
+
+-- deepseek harness源码方式安装
+git clone https://github.com/deepseek-ai/deepseek-harness
+cd deepseek-harness
+
+# 2. 安装依赖（现在用 pnpm 了）
+pnpm install
+
+# 3. 构建项目
+pnpm build
+
+# 4. 启动
+pnpm dsh web
+
+Ctrl + C停止
+
+
